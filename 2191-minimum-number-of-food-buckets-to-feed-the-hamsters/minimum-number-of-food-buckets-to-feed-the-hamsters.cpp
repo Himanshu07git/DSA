@@ -1,5 +1,7 @@
 class Solution {
 public:
+// Greedy Approach
+
     int minimumBuckets(string hamsters) {
         int n= hamsters.size();
         int count=0;
